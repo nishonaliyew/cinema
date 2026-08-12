@@ -1,0 +1,348 @@
+{
+    "1": {
+        "name": "Borilar",
+        "year": "2022",
+        "genre": "Jahon kinosi",
+        "file_id": "BAACAgIAAxkBAAOzanvnxmwl0E1MESCSRc6GpA0ktzkAAsqnAAJYfuFLu6Tm8Yu_4KE9BA",
+        "ratings": [
+            2
+        ],
+        "user_ratings": {
+            "8831478927": 2
+        }
+    },
+    "2": {
+        "name": "Sotqin",
+        "year": "2024",
+        "genre": "Ozbek kinosi",
+        "file_id": "BAACAgIAAxkBAAPIanvo0ho3TVXBu_aPEdVB8kGlHWsAAs2nAAJYfuFLd0XlEJk5hX09BA",
+        "ratings": [],
+        "user_ratings": {},
+        "views": 1
+    },
+    "3": {
+        "name": "Jasur",
+        "year": "2021",
+        "genre": "Ozbek kinosi",
+        "file_id": "BAACAgIAAxkBAAPTanvpTaFko-UMDjOE6aTot7E3CLwAAs-nAAJYfuFLcWWb4tYbxwY9BA",
+        "ratings": [],
+        "user_ratings": {}
+    },
+    "4": {
+        "name": "Qovun Ogrilari",
+        "year": "2026",
+        "genre": "Ozbek",
+        "file_id": "BAACAgIAAxkBAAPjanvp2Nmhx_EHlmMpNjr1NMphXKcAAtKnAAJYfuFL5rM3H1uTnoY9BA",
+        "ratings": [],
+        "user_ratings": {}
+    },
+    "5": {
+        "name": "Ustasi Farang Folbin",
+        "year": "2023",
+        "genre": "Ozbek",
+        "file_id": "BAACAgIAAxkBAAPuanvqN8EUUE0reMKYV86Qc5xW1_UAAtinAAJYfuFLQdCatTl_KqQ9BA",
+        "ratings": [],
+        "user_ratings": {}
+    },
+    "6": {
+        "name": "Zamonoviy sovchilar 4",
+        "year": "2025",
+        "genre": "Ozbek",
+        "file_id": "BAACAgIAAxkBAAP5anvqh9BJ7CUvanz39jvSgKAGD2YAAtqnAAJYfuFLazXeRzJw0qk9BA",
+        "ratings": [],
+        "user_ratings": {}
+    },
+    "7": {
+        "name": "Sen bilan birga",
+        "year": "2024",
+        "genre": "Ozbek kino",
+        "file_id": "BAACAgIAAxkBAAIBC2p76-C2Y6P1lF2BojUImsyPZ4QuAALkpwACWH7hSxaZZWdUYlBcPQQ",
+        "ratings": [
+            5
+        ],
+        "user_ratings": {
+            "6982165454": 5
+        },
+        "views": 1
+    },
+    "8": {
+        "name": "Sevip qoldim",
+        "year": "2021",
+        "genre": "Ozbek kino",
+        "file_id": "BAACAgIAAxkBAAIBFmp77FqYVIVZ9s2jKxlpfV6e3UsxAALppwACWH7hS7l0mjdr80_oPQQ",
+        "ratings": [],
+        "user_ratings": {},
+        "views": 1
+    },
+    "9": {
+        "name": "Panoh",
+        "year": "2020",
+        "genre": "Ozbek kino",
+        "file_id": "BAACAgIAAxkBAAIBIWp77Qm22N0fqJ0R2TvVc8J_ZtD-AALtpwACWH7hSwIJa0O9uXtVPQQ",
+        "ratings": [],
+        "user_ratings": {}
+    },
+    "10": {
+        "name": "Puling bolsa",
+        "year": "2021",
+        "genre": "Ozbek kino",
+        "file_id": "BAACAgIAAxkBAAIBLGp77VDGOqSWuW40xy32tbV4HiOxAALwpwACWH7hS9oE8gxC4opLPQQ",
+        "ratings": [
+            5
+        ],
+        "user_ratings": {
+            "7375969827": 5
+        },
+        "views": 1
+    },
+    "11": {
+        "name": "Labbay rais",
+        "year": "2020",
+        "genre": "Ozbek kino",
+        "file_id": "BAACAgIAAxkBAAIBN2p77ZedL9Z2jrT1FHAGWGyoMs2nAAL1pwACWH7hS9SXXhQx45ljPQQ",
+        "ratings": [],
+        "user_ratings": {},
+        "views": 1
+    },
+    "12": {
+        "name": "So'qoqdagi sarguzasht",
+        "year": "2025",
+        "genre": "Ozbek kino",
+        "file_id": "BAACAgIAAxkBAAIBRGp77jGwI2NaO0kmkstTNDwvQ2ZtAAL4pwACWH7hS-8mOKJGS_72PQQ",
+        "ratings": [],
+        "user_ratings": {}
+    },
+    "13": {
+        "name": "Akajon Xizmatingizdamiz",
+        "year": "2024",
+        "genre": "Ozbek kino",
+        "file_id": "BAACAgIAAxkBAAIBsWp7_eiuAn1N9BIoVML6hN0NhhOIAAIpqAACWH7hS722dEOozoR8PQQ",
+        "ratings": [],
+        "user_ratings": {},
+        "views": 1
+    },
+    "14": {
+        "name": "Erkatoy",
+        "year": "2022",
+        "genre": "Ozbek film",
+        "file_id": "BAACAgIAAxkBAAIBwWp7_xkkWYG5twwqlE7P8FSTZsHcAAItqAACWH7hS4DxoYk5rkWiPQQ",
+        "ratings": [],
+        "user_ratings": {},
+        "views": 0
+    },
+    "15": {
+        "name": "Chempion",
+        "year": "20244",
+        "genre": "Ozbek kino",
+        "file_id": "BAACAgIAAxkBAAIB52p8AAGXQZ32d-Y1wNAN8Es49Yn5dwACL6gAAlh-4UuBZkTIsg4Ygz0E",
+        "ratings": [],
+        "user_ratings": {},
+        "views": 0
+    },
+    "16": {
+        "name": "Kelgindi kelin",
+        "year": "2021",
+        "genre": "Ozbek kino",
+        "file_id": "BAACAgIAAxkBAAIB8Gp8AQJBbLBklR6ntJgh-Sl6CLXZAAI3qAACWH7hS2b109-0nQTGPQQ",
+        "ratings": [],
+        "user_ratings": {},
+        "views": 0
+    },
+    "17": {
+        "name": "Oybibi",
+        "year": "2021",
+        "genre": "Ozbek kino",
+        "file_id": "BAACAgIAAxkBAAIB-Wp8AmbIJq9_PoIDecIhG1xfPLDTAAJCqAACWH7hS_jdOIpBpqqBPQQ",
+        "ratings": [],
+        "user_ratings": {},
+        "views": 0
+    },
+    "18": {
+        "name": "Ichkaridagi odam",
+        "year": "2015",
+        "genre": "Ozbek kino",
+        "file_id": "BAACAgIAAxkBAAICBGp8ArM6Gid3BmYppjqJutC7rTbsAAJEqAACWH7hSwHHaClJaSj0PQQ",
+        "ratings": [
+            5
+        ],
+        "user_ratings": {
+            "6570315540": 5
+        },
+        "views": 1
+    },
+    "19": {
+        "name": "Dadam bilmasin",
+        "year": "2019",
+        "genre": "Ozbek kino",
+        "file_id": "BAACAgIAAxkBAAICD2p8AytoqoJFNvkqgwEvG-rbq6pqAAJGqAACWH7hS1KFzLV3hNX4PQQ",
+        "ratings": [],
+        "user_ratings": {},
+        "views": 0
+    },
+    "20": {
+        "name": "Oling quda-bering quda",
+        "year": "2019",
+        "genre": "Ozbek kino",
+        "file_id": "BAACAgIAAxkBAAICGmp8A3e8_zfaIOUDa2t4xv6WsLSXAAJKqAACWH7hS9IQd5B8CxvWPQQ",
+        "ratings": [],
+        "user_ratings": {},
+        "views": 0
+    },
+    "21": {
+        "name": "Tilim qursin",
+        "year": "2024",
+        "genre": "Ozbek kino",
+        "file_id": "BAACAgIAAxkBAAICJWp8BCdamha2fJUDKwcN5k1VqjX4AAJQqAACWH7hS1L0Nrd_FozXPQQ",
+        "ratings": [],
+        "user_ratings": {},
+        "views": 0
+    },
+    "22": {
+        "name": "Tundan tonggacha",
+        "year": "2025",
+        "genre": "Ozbek kino",
+        "file_id": "BAACAgIAAxkBAAICMGp8BHifIpdecM70HmXfHt0wKdnWAAJRqAACWH7hS9jN1WGyGtMRPQQ",
+        "ratings": [],
+        "user_ratings": {},
+        "views": 0
+    },
+    "23": {
+        "name": "Ulfatlar",
+        "year": "2019",
+        "genre": "Ozbek kino",
+        "file_id": "BAACAgIAAxkBAAICO2p8BL8L47jMTrlE9melsh_WaxjbAAJTqAACWH7hSxId0Uey4YnIPQQ",
+        "ratings": [],
+        "user_ratings": {},
+        "views": 0
+    },
+    "24": {
+        "name": "Том и Джерри",
+        "year": "2015",
+        "genre": "Mutfilm",
+        "category": "cartoon",
+        "file_id": "BAACAgIAAxkBAAICmGp8MyH4S_cj-UJmnnIu8KeKUkNYAALHqQACWH7hS-VLpS49Tz9YPQQ",
+        "ratings": [],
+        "user_ratings": {},
+        "views": 0
+    },
+    "25": {
+        "name": "Muzqaymoq",
+        "year": "2019",
+        "genre": "Mutfilm",
+        "category": "cartoon",
+        "file_id": "BAACAgIAAxkBAAICpGp8M3ckU3Ef8PYVhils5yz360I6AALZqQACWH7hS5gbUByZEdiYPQQ",
+        "ratings": [],
+        "user_ratings": {},
+        "views": 0
+    },
+    "26": {
+        "name": "Yashil makon multfilm",
+        "year": "2015",
+        "genre": "Mutfilm",
+        "category": "cartoon",
+        "file_id": "BAACAgIAAxkBAAICsGp8M-HJWPOzWGaFjOyVnk4hCWfXAALpqQACWH7hS1OxzMXzBdR1PQQ",
+        "ratings": [],
+        "user_ratings": {},
+        "views": 0
+    },
+    "27": {
+        "name": "Makkajuxori va Sabzi urugini",
+        "year": "2016",
+        "genre": "Mutfilm",
+        "category": "cartoon",
+        "file_id": "BAACAgIAAxkBAAICvGp8NFkXhywnB6W7nJJugtGkedOVAAL4qQACWH7hS3qY3rV749bdPQQ",
+        "ratings": [],
+        "user_ratings": {},
+        "views": 0
+    },
+    "28": {
+        "name": "Badantarbiya 2",
+        "year": "2019",
+        "genre": "Mutfilm",
+        "category": "cartoon",
+        "file_id": "BAACAgIAAxkBAAICyGp8NJNiJMUnhMGIUQOYNC9EzcguAAIBqgACWH7hS0i9hEZkq8KwPQQ",
+        "ratings": [],
+        "user_ratings": {},
+        "views": 0
+    },
+    "29": {
+        "name": "Kuchukchalar jamoasi",
+        "year": "2021",
+        "genre": "Mutfilm",
+        "category": "cartoon",
+        "file_id": "BAACAgIAAxkBAAIC1Gp8NQzgN7pbX8qBSHrdHaE5aQ2SAAILqgACWH7hS8Vmc7ZfK9eaPQQ",
+        "ratings": [],
+        "user_ratings": {},
+        "views": 0
+    },
+    "30": {
+        "name": "Asalari Maya",
+        "year": "20213",
+        "genre": "Mutfilm",
+        "category": "cartoon",
+        "file_id": "BAACAgIAAxkBAAIC4Gp8NUMKcLVs8mwhtYLhG5JCZj9vAAJymwACyNGYS3TFWJRoBN-2PQQ",
+        "ratings": [],
+        "user_ratings": {},
+        "views": 0
+    },
+    "31": {
+        "name": "The Boss Baby's Best Scenes",
+        "year": "2013",
+        "genre": "Mutfilm",
+        "category": "cartoon",
+        "file_id": "BAACAgIAAxkBAAIC7Gp8NXQ06zNUpLrECi2WbwIM3vtjAAI5XwAC7s8pSSNOYcpE6UZDPQQ",
+        "ratings": [],
+        "user_ratings": {},
+        "views": 0
+    },
+    "32": {
+        "name": "KAY va PANDA",
+        "year": "2019",
+        "genre": "Mutfilm",
+        "category": "cartoon",
+        "file_id": "BAACAgIAAxkBAAIC_Wp8NgjfES9H9vzNB5eO_rmgzGsuAAIiiAAC6KBgS8PyfL-mp4AkPQQ",
+        "ratings": [],
+        "user_ratings": {},
+        "views": 0
+    },
+    "33": {
+        "name": "KUNG FU PANDA 3",
+        "year": "2021",
+        "genre": "Mutfilm",
+        "category": "cartoon",
+        "file_id": "BAACAgIAAxkBAAIDBmp8NiishEoLHU6mynz9uYj4nxxDAAIJsgACu72ISa5Zklv941D8PQQ",
+        "ratings": [],
+        "user_ratings": {},
+        "views": 0
+    },
+    "34": {
+        "name": "YOLG’IZ ASKAR",
+        "year": "2005",
+        "genre": "Jahon urushi",
+        "category": "war",
+        "file_id": "BAACAgIAAxkBAAIDF2p8ODXAi5GpaVaLIdJ33wsIIaYqAAI-qgACWH7hS0gW6QPyMiKuPQQ",
+        "ratings": [],
+        "user_ratings": {},
+        "views": 0
+    },
+    "35": {
+        "name": "Stalingrad",
+        "year": "2003",
+        "genre": "Jahonn urushi",
+        "category": "war",
+        "file_id": "BAACAgIAAxkBAAIDI2p8OLC4gdpfteVMk1Mce2M8wfGjAAJKqgACWH7hS_SfBkvSnXkGPQQ",
+        "ratings": [],
+        "user_ratings": {},
+        "views": 0
+    },
+    "36": {
+        "name": "1941-1945   2023 premerya",
+        "year": "2016",
+        "genre": "Johon Urushi",
+        "category": "war",
+        "file_id": "BAACAgIAAxkBAAIDLGp8OSkL0EP_0_emFJpX0Gl0AernAAJTqgACWH7hS5XvmcJl54JzPQQ",
+        "ratings": [],
+        "user_ratings": {},
+        "views": 0
+    }
+}
