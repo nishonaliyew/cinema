@@ -1,16 +1,12 @@
-SHAXZOD CINEMA — VERCEL
-
-1. GitHub'ga shu papkadagi fayllarni yuklang.
-2. Vercel'da GitHub repository'ni Import qiling.
-3. Environment Variables qo'shing:
-   BOT_TOKEN = BotFather'dan yangi token
-   ADMIN_ID = 8831478927
-   WEBHOOK_SECRET = o'zingiz tanlagan uzun maxfiy so'z
-   PUBLIC_URL = ixtiyoriy (Vercel URL avtomatik olinadi)
-4. Deploy qiling.
-5. Deploy bo'lgach brauzerda: https://SIZNING-DOMENINGIZ/api/setup manzilini bir marta oching.
-6. Telegram'da botga /start yuboring.
-
-MUHIM:
-- BOT TOKENNI kodga yozmang.
-- Vercel serverless fayl tizimi doimiy database emas. movies.json faqat boshlang'ich ma'lumot sifatida ishlaydi; admin qo'shgan/o'chirgan kinolar redeploy/cold instance paytida yo'qolishi mumkin. Doimiy kino ombori uchun keyin Redis/Postgres kabi database ulash kerak.
+1. Supabase project yarating.
+2. SQL Editor'da SUPABASE_SQL.txt ichidagi SQL'ni ishga tushiring.
+3. Vercel Environment Variables qo'ying:
+BOT_TOKEN = YANGI BotFather token
+ADMIN_ID = 8831478927
+SUPABASE_URL = https://YOUR_PROJECT.supabase.co
+SUPABASE_SERVICE_ROLE_KEY = Supabase service_role key
+WEBHOOK_SECRET = o'zingiz tanlagan maxfiy so'z
+4. Redeploy qiling.
+5. https://YOUR-VERCEL-DOMAIN/api/setup ni brauzerda oching.
+6. ok:true chiqsa Telegram'da /start yuboring.
+MUHIM: tokenni GitHub'ga yozmang. Eski oshkor bo'lgan tokenni BotFather'da revoke qiling.

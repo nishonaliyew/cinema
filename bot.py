@@ -1,6 +1,5 @@
 import json
 import os
-from pathlib import Path
 
 from telegram import Update, InlineKeyboardButton, InlineKeyboardMarkup
 from telegram.ext import (
@@ -18,8 +17,9 @@ from telegram.ext import (
 
 BOT_TOKEN = os.getenv("BOT_TOKEN", "")
 ADMIN_ID = int(os.getenv("ADMIN_ID", "8831478927"))
-BASE_DIR = Path(__file__).resolve().parent
-DATA_FILE = str(BASE_DIR / "movies.json")
+SUPABASE_URL = os.getenv("SUPABASE_URL", "").rstrip("/")
+SUPABASE_KEY = os.getenv("SUPABASE_SERVICE_ROLE_KEY", "")
+DATA_FILE = "movies.json"
 
 # ============================================================
 # BO'LIMLAR
@@ -33,41 +33,62 @@ CATEGORIES = {
 }
 
 # ============================================================
-# DATABASE
+# SUPABASE DATABASE
 # ============================================================
 
+import requests
+
+def _headers():
+    return {"apikey": SUPABASE_KEY, "Authorization": f"Bearer {SUPABASE_KEY}", "Content-Type": "application/json"}
+
+def _sb_get(path):
+    r=requests.get(f"{SUPABASE_URL}/rest/v1/{path}", headers=_headers(), timeout=15); r.raise_for_status(); return r.json()
+
+def _sb_post(path, payload):
+    h={**_headers(), "Prefer":"resolution=merge-duplicates,return=minimal"}
+    r=requests.post(f"{SUPABASE_URL}/rest/v1/{path}", headers=h, json=payload, timeout=20); r.raise_for_status()
+
 def load_movies():
-    if not os.path.exists(DATA_FILE):
-        return {}
-
     try:
-        with open(DATA_FILE, "r", encoding="utf-8") as f:
-            data = json.load(f)
-
-        return data if isinstance(data, dict) else {}
-
-    except Exception as e:
-        print("DATABASE XATOSI:", e)
+        rows=_sb_get("movies?select=id,data")
+        data={str(x["id"]):x["data"] for x in rows}
+        if data: return data
+        if os.path.exists(DATA_FILE):
+            with open(DATA_FILE,"r",encoding="utf-8") as f: seed=json.load(f)
+            if isinstance(seed,dict) and seed:
+                save_movies(seed); return seed
         return {}
-
+    except Exception as e:
+        print("SUPABASE LOAD XATOSI:",e); return {}
 
 def save_movies(data):
-    with open(DATA_FILE, "w", encoding="utf-8") as f:
-        json.dump(
-            data,
-            f,
-            ensure_ascii=False,
-            indent=4
-        )
+    try:
+        old={str(x["id"]) for x in _sb_get("movies?select=id")}
+        new={str(x) for x in data.keys()}
+        for movie_id in old-new:
+            r=requests.delete(f"{SUPABASE_URL}/rest/v1/movies?id=eq.{movie_id}",headers=_headers(),timeout=15); r.raise_for_status()
+        rows=[{"id":str(k),"data":v} for k,v in data.items()]
+        if rows: _sb_post("movies",rows)
+    except Exception as e:
+        print("SUPABASE SAVE XATOSI:",e)
 
+def load_users():
+    try: return {int(x["id"]) for x in _sb_get("users?select=id")}
+    except Exception as e: print("SUPABASE USERS LOAD XATOSI:",e); return set()
 
-movies = load_movies()
+def register_user_full(user):
+    users.add(int(user.id))
+    try:
+        _sb_post("users",[{"id":int(user.id),"name":user.full_name or "","username":user.username or ""}])
+    except Exception as e: print("SUPABASE USER SAVE XATOSI:",e)
+
+movies=load_movies()
 
 # Foydalanuvchi holatlari
 user_states = {}
 
 # Foydalanuvchilar
-users = set()
+users = load_users()
 
 
 # ============================================================
@@ -203,9 +224,7 @@ async def start(
     context: ContextTypes.DEFAULT_TYPE
 ):
 
-    register_user(
-        update.effective_user.id
-    )
+    register_user_full(update.effective_user)
 
     await update.message.reply_text(
         "🎬 SHAXZOD CINEMA\n\n"
@@ -1197,9 +1216,7 @@ async def messages(
     context: ContextTypes.DEFAULT_TYPE
 ):
 
-    register_user(
-        update.effective_user.id
-    )
+    register_user_full(update.effective_user)
 
     user_id = update.effective_user.id
 
@@ -1403,78 +1420,20 @@ async def cancel(
 # BOTNI ISHGA TUSHIRISH
 # ============================================================
 
+def build_application():
+    if not BOT_TOKEN: raise RuntimeError("BOT_TOKEN environment variable topilmadi")
+    app=Application.builder().token(BOT_TOKEN).build()
+    app.add_handler(CommandHandler("start", start))
+    app.add_handler(CommandHandler("admin", admin_command))
+    app.add_handler(CommandHandler("cancel", cancel))
+    app.add_handler(CallbackQueryHandler(buttons))
+    app.add_handler(MessageHandler(filters.VIDEO, video_handler))
+    app.add_handler(MessageHandler(filters.TEXT & ~filters.COMMAND, messages))
+    return app
+
 def main():
-
-    print(
-        "🎬 SHAXZOD CINEMA 3.0 ishga tushdi!"
-    )
-
-    print(
-        f"📦 Omborda {len(movies)} ta kino bor."
-    )
-
-    app = (
-        Application
-        .builder()
-        .token(BOT_TOKEN)
-        .build()
-    )
-
-    # /start
-    app.add_handler(
-        CommandHandler(
-            "start",
-            start
-        )
-    )
-
-    # /admin
-    app.add_handler(
-        CommandHandler(
-            "admin",
-            admin_command
-        )
-    )
-
-    # /cancel
-    app.add_handler(
-        CommandHandler(
-            "cancel",
-            cancel
-        )
-    )
-
-    # Tugmalar
-    app.add_handler(
-        CallbackQueryHandler(
-            buttons
-        )
-    )
-
-    # Video
-    app.add_handler(
-        MessageHandler(
-            filters.VIDEO,
-            video_handler
-        )
-    )
-
-    # Matn
-    app.add_handler(
-        MessageHandler(
-            filters.TEXT & ~filters.COMMAND,
-            messages
-        )
-    )
-
-    print(
-        "🤖 Bot Telegramda kutmoqda..."
-    )
-
-    app.run_polling(
-        drop_pending_updates=True
-    )
-
+    app=build_application()
+    app.run_polling(drop_pending_updates=True)
 
 if __name__ == "__main__":
     main()

@@ -1,0 +1,9 @@
+create table if not exists public.movies (
+  id text primary key,
+  data jsonb not null
+);
+create table if not exists public.users (
+  id bigint primary key,
+  name text default '',
+  username text default ''
+);
